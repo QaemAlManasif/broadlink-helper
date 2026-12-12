@@ -1,5 +1,7 @@
 # Set up Broadlink Connect with the Broadlink Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/broadlink-connect-setup](https://qaemdev.com/guides/broadlink-connect-setup)**.
+
 Broadlink Connect puts the remotes you already have on the XENEON EDGE. A Broadlink device learns the buttons of your TV, air conditioner or fan remote, and the widget lays them out as a remote pad, chains them into macros and switches your Broadlink smart plugs. The widget reaches your Broadlink devices through the Broadlink Helper, a free app for your PC, and everything stays on your own network.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.

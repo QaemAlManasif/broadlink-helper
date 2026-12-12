@@ -27,4 +27,4 @@ Settings > Apps > Installed apps > **Broadlink Helper** > Uninstall. Its data an
 
 ## Support
 
-https://qaemdev.com/guides/broadlink-connect-setup
+[Setup guide](SETUP.md)
